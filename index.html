@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#081632" />
+  <title>A Little Surprise For You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Great+Vibes&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="stars"></div>
+
+  <!-- SCREEN 1: PASSWORD -->
+  <section id="lock-screen" class="screen active">
+    <div class="corner corner-tl"></div>
+    <div class="corner corner-br"></div>
+
+    <div class="lock-card glass">
+      <p class="eyebrow">A private little surprise</p>
+      <h1>Enter the secret date</h1>
+      <p class="subtitle">Hint: her birthday — day and month</p>
+
+      <div id="pin-dots" class="pin-dots" aria-label="4 digit password">
+        <span></span><span></span><span></span><span></span>
+      </div>
+
+      <div class="keypad">
+        <button data-key="1">1</button><button data-key="2">2</button><button data-key="3">3</button>
+        <button data-key="4">4</button><button data-key="5">5</button><button data-key="6">6</button>
+        <button data-key="7">7</button><button data-key="8">8</button><button data-key="9">9</button>
+        <button data-key="clear" class="special">×</button><button data-key="0">0</button><button data-key="back" class="special">⌫</button>
+      </div>
+
+      <p id="lock-message" class="lock-message"></p>
+    </div>
+  </section>
+
+  <!-- WRONG PASSWORD MODAL -->
+  <div id="wrong-modal" class="modal">
+    <div class="modal-box glass">
+      <div class="cat">♡</div>
+      <h2>Wrong password!</h2>
+      <p>Try the day and month of your birthday.</p>
+      <button id="try-again" class="primary-btn">Try again</button>
+    </div>
+  </div>
+
+  <!-- SCREEN 2: ENVELOPE -->
+  <section id="envelope-screen" class="screen">
+    <div class="envelope-wrap">
+      <p class="eyebrow">Tap the seal to open</p>
+      <div id="envelope" class="envelope">
+        <div class="letter-preview">
+          <h3>For You,</h3>
+          <p class="script">My Favourite Person</p>
+        </div>
+        <div class="back"></div>
+        <div class="flap"></div>
+        <button id="wax-seal" class="wax-seal" aria-label="Open envelope">♡</button>
+        <div class="front-left"></div>
+        <div class="front-right"></div>
+        <div class="front-bottom"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAIN WEBSITE -->
+  <main id="main-site" class="screen main-screen">
+    <header class="hero panel">
+      <nav>
+        <span class="logo">For Her ♡</span>
+        <button id="music-toggle" class="music-btn">♫ Play music</button>
+      </nav>
+
+      <div class="hero-content">
+        <p class="eyebrow">Happy Birthday, My Love</p>
+        <h1>To the girl who makes<br><span>my world softer.</span></h1>
+        <p class="hero-copy">
+          This little website is only a small part of everything I wish I could give you.
+        </p>
+        <button class="primary-btn" data-scroll="#letter">Read my letter</button>
+      </div>
+
+      <div class="floating-heart h1">♡</div>
+      <div class="floating-heart h2">♡</div>
+      <div class="floating-heart h3">♡</div>
+    </header>
+
+    <section id="letter" class="panel letter-section">
+      <div class="paper-stack">
+        <article class="paper">
+          <p class="eyebrow dark">A letter from my heart</p>
+          <h2>For You, <span class="script">My Favourite Person</span></h2>
+          <p>
+            Meeting you is one of the best things that has ever happened to me.
+            Thank you for every laugh, every conversation, every small moment,
+            and every memory we have made together.
+          </p>
+          <p>
+            You make me feel safe, appreciated, and understood in ways I never expected.
+            I may not always have the perfect words, but I hope you always know
+            how deeply important you are to me.
+          </p>
+          <p>
+            Whatever the future brings, I will always be grateful that our paths crossed.
+            Happy birthday, sayang. I hope this new chapter gives you all the happiness
+            you deserve.
+          </p>
+          <p class="signature">Always yours, <span>Your Name</span></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel memories-section">
+      <div class="section-heading">
+        <p class="eyebrow">Little pieces of happiness</p>
+        <h2>Our <span class="script">Memories</span></h2>
+        <p>Replace these sample pictures with your own photos.</p>
+      </div>
+
+      <div class="polaroid-grid">
+        <figure class="polaroid rotate-left">
+          <img src="assets/photo-1.jpg" alt="Memory 1">
+          <figcaption>Our first favourite memory</figcaption>
+        </figure>
+        <figure class="polaroid rotate-right">
+          <img src="assets/photo-2.jpg" alt="Memory 2">
+          <figcaption>A day I never want to forget</figcaption>
+        </figure>
+        <figure class="polaroid rotate-left-small">
+          <img src="assets/photo-3.jpg" alt="Memory 3">
+          <figcaption>Your smile, my favourite view</figcaption>
+        </figure>
+        <figure class="polaroid rotate-right-small">
+          <img src="assets/photo-4.jpg" alt="Memory 4">
+          <figcaption>More adventures with you</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="panel flower-section">
+      <div class="flower-copy">
+        <p class="eyebrow">Something that never wilts</p>
+        <h2>Flowers for<br><span class="script">my favourite person</span></h2>
+        <p>
+          Because you deserve every beautiful thing this world has to offer.
+          Thank you for being kind, caring, strong, and wonderfully you.
+        </p>
+      </div>
+
+      <div class="bouquet" aria-label="Blue flower bouquet">
+        <div class="flower f1">✿</div>
+        <div class="flower f2">✿</div>
+        <div class="flower f3">✿</div>
+        <div class="flower f4">✿</div>
+        <div class="flower f5">✿</div>
+        <div class="flower f6">✿</div>
+        <div class="flower f7">✿</div>
+        <div class="wrap-paper"></div>
+        <div class="ribbon">♡</div>
+      </div>
+    </section>
+
+    <section class="panel playlist-section">
+      <div class="player-card glass">
+        <div class="album-art">♡</div>
+        <div>
+          <p class="tiny">NOW PLAYING</p>
+          <h3 id="song-title">Our Song</h3>
+          <p id="song-artist">Add your favourite song</p>
+        </div>
+        <button id="main-play" class="round-play">▶</button>
+      </div>
+
+      <div class="playlist-copy">
+        <p class="eyebrow">Songs that remind me of you</p>
+        <h2>A <span class="script">Playlist</span> For You</h2>
+        <div class="song-list">
+          <button class="song active" data-title="Our Song" data-artist="Add your favourite song">
+            <span>01</span><div><b>Our Song</b><small>Your Artist</small></div>
+          </button>
+          <button class="song" data-title="Favourite Memory" data-artist="Your Artist">
+            <span>02</span><div><b>Favourite Memory</b><small>Your Artist</small></div>
+          </button>
+          <button class="song" data-title="Always You" data-artist="Your Artist">
+            <span>03</span><div><b>Always You</b><small>Your Artist</small></div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel final-section">
+      <div class="final-card glass">
+        <p class="eyebrow">One last thing</p>
+        <h2>Will you keep making<br>beautiful memories with me?</h2>
+        <div class="answer-buttons">
+          <button id="yes-btn" class="primary-btn">Yes ♡</button>
+          <button id="of-course-btn" class="secondary-btn">Of course</button>
+        </div>
+        <p id="final-message"></p>
+      </div>
+    </section>
+
+    <footer>
+      Made with love, just for you ♡
+    </footer>
+  </main>
+
+  <!-- Put your own MP3 file in assets/song.mp3 -->
+  <audio id="bg-music" loop>
+    <source src="assets/song.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
