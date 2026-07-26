@@ -1,0 +1,49 @@
+<!doctype html><html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>For My Favourite Person</title><link rel='preconnect' href='https://fonts.googleapis.com'><link rel='preconnect' href='https://fonts.gstatic.com' crossorigin><link href='https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Great+Vibes&family=Montserrat:wght@400;600;700&display=swap' rel='stylesheet'><link rel='stylesheet' href='style.css'></head><body>
+<canvas id='stars'></canvas><div id='petals'></div>
+<section id='lock' class='screen active'><div class='card glass center'><p class='eyebrow'>A private surprise</p><h1>Enter the secret date</h1><p class='muted'>Hint: birthday — day + month</p><div id='dots' class='dots'><i></i><i></i><i></i><i></i></div><div class='keypad'>
+<button>1</button><button>2</button><button>3</button><button>4</button><button>5</button><button>6</button><button>7</button><button>8</button><button>9</button><button data-k='clear' class='special'>×</button><button>0</button><button data-k='back' class='special'>⌫</button></div></div></section>
+<div id='wrong' class='modal'><div class='glass wrong'><div class='cat'>ฅ^•ﻌ•^ฅ</div><h2>Wrong password!</h2><p>Try her birthday: DDMM</p><button id='again' class='btn primary'>Try again</button></div></div>
+<section id='envelopeScreen' class='screen'><div class='center'><p class='eyebrow'>Tap the seal</p><div id='envelope' class='envelope'><div class='eback'></div><div class='letter'><p>For You,</p><h2>My Favourite Person</h2><small>There is something I have been wanting to tell you…</small></div><div class='flap'></div><div class='left'></div><div class='right'></div><div class='bottom'></div><button id='seal' class='seal'>♡</button></div></div></section>
+<main id='site' class='screen site'>
+<header class='hero section'><nav><b class='brand'>For Her ♡</b><div><button id='musicBtn' class='pill'>♫ Music</button><button id='petalBtn' class='pill'>✿ Petals</button></div></nav><div class='heroText'><p class='eyebrow'>Happy Birthday, <span data-gf>My Love</span></p><h1>To the girl who makes<br><em>my world beautiful.</em></h1><p>This little website holds my favourite words, songs and memories with you.</p><button class='btn primary' data-go='#letterSec'>Open my letter</button></div><div class='moon'></div></header>
+<section class='section countdown'><div><p class='eyebrow'>Every second with you matters</p><h2>Since our story began</h2><div class='countgrid'><div><strong id='d'>0</strong><span>Days</span></div><div><strong id='h'>0</strong><span>Hours</span></div><div><strong id='m'>0</strong><span>Minutes</span></div><div><strong id='s'>0</strong><span>Seconds</span></div></div><p class='muted'>Since <span id='dateText'></span></p></div></section>
+<section id='letterSec' class='section letterSec'><article class='paper'><p class='eyebrow dark'>A letter from my heart</p><h2>For You, <span>My Favourite Person</span></h2><div id='typed'></div><p class='signature'>Always yours,<br><b data-me>Your Name</b></p></article></section>
+<section class='section memories scrapbookMemories'>
+  <div class='scrapbookTitle'>
+    <p class='eyebrow'>Every photo tells a story</p>
+    <h2>Our <span>Memories</span></h2>
+  </div>
+
+  <div class='scrapbookGrid'>
+    <div class='scrapLeft'>
+      <div class='scrapPhoto tall flowerFrame'><img src='assets/photo-5.jpg' alt='Memory 1'></div>
+      <div class='scrapPhoto small top flowerFrame'><img src='assets/photo-2.jpg' alt='Memory 2'></div>
+      <div class='scrapPhoto small middle flowerFrame'><img src='assets/photo-3.jpg' alt='Memory 3'></div>
+      <div class='scrapPhoto small bottom flowerFrame'><img src='assets/photo-7.jpg' alt='Memory 4'></div>
+      <span class='flowerDecor fd1'>✿</span><span class='flowerDecor fd2'>✿</span><span class='flowerDecor fd3'>✿</span>
+    </div>
+
+    <div class='scrapRight'>
+      <div class='videoFrame flowerFrame'>
+        <video id='memoryVideo' autoplay muted loop playsinline poster='assets/video-poster.mp4'>
+          <source src='assets/video-poster.mp4' type='video/mp4'>
+        </video>
+        <button id='videoSoundBtn' class='videoSoundBtn'>Tap for sound ♫</button>
+      </div>
+
+      <div class='memoryWords'>
+        <p>You're the most beautiful girl I've ever met,<br>You're so charming,<br>kind,<br>and always cheerful❤️</p>
+      </div>
+
+      <div class='scrapPhoto feature flowerFrame'><img src='assets/photo-4.jpg' alt='Memory 5'></div>
+      <div class='scrapPhoto mini flowerFrame'><img src='assets/photo-6.jpg' alt='Memory 6'></div>
+      <span class='flowerDecor fd4'>✿</span><span class='flowerDecor fd5'>✿</span><span class='flowerDecor fd6'>✿</span>
+    </div>
+  </div>
+</section>
+<section class='section timelineSec'><div class='heading'><p class='eyebrow'>The story of us</p><h2>Our little timeline</h2></div><div class='timeline'><article><b>01</b><div><small>First day</small><h3>The day we met</h3><p>Hari pertama kita jumpa dekat KTM BM dan agak neves tapi cuba untuk nampak cool HAHAHAHAHA.</p></div></article><article><b>02</b><div><small>Special date</small><h3>Our favourite moment</h3><p>Bagi bby our fav moment kita call setiap malam sampai tidur. Satu lagi hari pertama kita jumpa dan spendtime bersama sampai malam hehehehe. </p></div></article><article><b>03</b><div><small>Today</small><h3>Another beautiful chapter</h3><p>Bby harap apa yang kita impikan akan tercapai salah satunya moment kita naik ke pelamin bersama sebagai suami isteri.</p></div></article></div></section>
+<section class='section reasons'><div><div class='heading'><p class='eyebrow'>Just some of the reasons</p><h2>Why I love you</h2></div><div class='glass reason'><small id='reasonNo'>01 / 20</small><p id='reasonText'>Sayang jadikan hari-hari biasa jadi istimewa.</p><button id='reasonBtn' class='btn primary'>Another reason ♡</button></div></div></section>
+<section class='section flowers'><div><p class='eyebrow'>Something that never wilts</p><h2>Flowers for<br><span>my favourite person</span></h2><p class='muted'>Tap the bouquet for a little surprise.</p></div><button id='bouquet' class='bouquet'><i>✿</i><i>✿</i><i>✿</i><i>✿</i><i>✿</i><i>✿</i><i>✿</i><i>✿</i><i>✿</i><i>✿</i><i>✿</i><i>✿</i><i>✿</i><i>✿</i><i>✿</i><i>✿</i><i>✿</i><i>✿</i><i>✿</i><i>✿</i><i>✿</i><i>✿</i><i>✿</i><i>✿</i><i>✿</i><b>♡</b></button></section>
+<section class='section playlist'><div class='glass player'><div class='album'>♡</div><div><small>NOW PLAYING</small><h3 id='trackTitle'>Our Song</h3><p id='trackArtist'>Add your own MP3</p><div class='bar'><i id='bar'></i></div></div><button id='play'>▶</button></div><div><p class='eyebrow'>Songs that remind me of you</p><h2>A <span>Playlist</span> for you</h2><div class='songs'><button class='song active' data-src='assets/lagu.mp3' data-title='Our Song'><b>01</b>Our Song</button><button class='song' data-src='assets/lagu-2.mp3' data-title='Our Wedding Song'><b>02</b>Favourite Memory</button><button class='song' data-src='assets/lagu-3.mp3' data-title='Always You'><b>03</b>Always You</button></div></div></section>
+<section class='section final'><div class='glass finalCard'><p class='eyebrow'>One last thing</p><h2>Will you marry me<br>and stay by my side forever? </h2><button id='yes' class='btn primary'>Yes ♡</button><button id='course' class='btn secondary'>Of course</button><p id='finalMsg'></p></div></section><footer>Made with love by <span data-me>Your Name</span> ♡</footer></main>
+<audio id='audio'></audio><script src='script.js'></script></body></html>
